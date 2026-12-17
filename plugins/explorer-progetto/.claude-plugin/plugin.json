@@ -1,0 +1,8 @@
+{
+  "name": "explorer-progetto",
+  "version": "0.1.0",
+  "description": "Pannello Explorer: albero di cartelle e file della sessione, con i file modificati e quelli su cui Claude sta lavorando",
+  "author": { "name": "Marzocchi srl" },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

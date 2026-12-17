@@ -1,0 +1,12 @@
+{
+  "name": "marzocchi-plugins",
+  "owner": { "name": "Marzocchi srl" },
+  "description": "Plugin per Claude Code e per l'app Claude usati in Marzocchi srl",
+  "plugins": [
+    {
+      "name": "explorer-progetto",
+      "source": "./plugins/explorer-progetto",
+      "description": "Pannello Explorer: albero di cartelle e file della sessione, con i file modificati e quelli su cui Claude sta lavorando"
+    }
+  ]
+}
