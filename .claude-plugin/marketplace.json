@@ -1,7 +1,7 @@
 {
-  "name": "marzocchi-plugins",
-  "owner": { "name": "Marzocchi srl" },
-  "description": "Plugin per Claude Code e per l'app Claude usati in Marzocchi srl",
+  "name": "fedro94-plugins",
+  "owner": { "name": "fedro94" },
+  "description": "Plugin per Claude Code e per l'app Claude",
   "plugins": [
     {
       "name": "explorer-progetto",

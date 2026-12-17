@@ -1,6 +1,6 @@
-# Plugin Claude di Marzocchi srl
+# Plugin Claude
 
-Plugin per Claude Code e per l'app Claude usati in Marzocchi srl.
+Plugin per Claude Code e per l'app Claude.
 
 | Plugin | Cosa fa |
 | --- | --- |
@@ -8,31 +8,21 @@ Plugin per Claude Code e per l'app Claude usati in Marzocchi srl.
 
 ## Installazione
 
-Il repository è privato: serve un account GitHub invitato nell'organizzazione marzocchi-srl, e sul PC GitHub collegato una volta così:
+Da un terminale (PowerShell), con Claude Code installato:
 
 ```powershell
-gh auth login
-```
-
-```powershell
-gh auth setup-git
-```
-
-Poi, da un terminale (PowerShell), con Claude Code installato:
-
-```powershell
-claude plugin install explorer-progetto --marketplace marzocchi-srl/claude-plugins
+claude plugin install explorer-progetto --marketplace fedro94/claude-plugins
 ```
 
 Oppure, dentro una sessione di Claude Code nel terminale:
 
 ```
-/plugin install explorer-progetto --marketplace marzocchi-srl/claude-plugins
+/plugin install explorer-progetto --marketplace fedro94/claude-plugins
 ```
 
 Alla domanda `Add marketplace?` rispondi `y`, poi scegli l'ambito **user** (Invio): il plugin vale per tutte le sessioni e tutti i progetti su quel PC, anche nell'app Claude.
 
-Nell'app Claude, dove `/plugin` non funziona: clic su **+** accanto alla casella del messaggio, poi **Plugins**, **Add marketplace** con `marzocchi-srl/claude-plugins`, poi **Add plugin**.
+Nell'app Claude, dove `/plugin` non funziona: clic su **+** accanto alla casella del messaggio, poi **Plugins**, **Add marketplace** con `fedro94/claude-plugins`, poi **Add plugin**.
 
 ## Aggiornare
 
